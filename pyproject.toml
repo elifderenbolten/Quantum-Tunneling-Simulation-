@@ -1,0 +1,14 @@
+[project]
+name = "quantum-tunneling"
+version = "0.1.0"
+description = "Teaching-grade quantum tunneling through a finite square barrier (ħ = 1)."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

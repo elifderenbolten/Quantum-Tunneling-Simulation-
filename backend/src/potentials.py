@@ -14,7 +14,7 @@ def free_particle(
     which is where we would come across the diffraction patterns.
 
     """
-    return np.zeros.like(X, dtype=float)
+    return np.zeros_like(X, dtype=float)
 
 #2 
 

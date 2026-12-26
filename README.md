@@ -1,5 +1,4 @@
 # Quantum-Tunneling-Simulation-
-# Quantum Tunneling Simulation
 
 A collaborative simulation exploring the 2D quantum tunneling effect by numerically solving the Time-Dependent Schrödinger Equation (TDSE).
 

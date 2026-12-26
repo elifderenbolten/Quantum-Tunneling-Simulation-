@@ -1,0 +1,37 @@
+import numpy as np
+from scipy import constants as const 
+
+# Here, the useful physical constants and derived quantities are defined in SI unites. 
+# These values will be consistently used throughout the project timeline including both backend and frontend
+
+#####################
+#Numerical Constants#
+#####################
+
+HBAR_SI=const.hbar      #1.0546e-34 J*s
+MASS_e = const.m_e   #9.109e-31 kg
+EV_to_J= const.eV    #1.602e-19 J
+
+################
+#Length Scaling#
+################
+
+L0= 1.0e-9 # 1 nm 
+
+#########################
+#Derived phsycial states#
+#########################
+
+E0_J= (HBAR_SI**2)/ (MASS_e*L0**2) #Energy scale in Joules
+E0_eV= E0_J/ EV_to_J            #Energy scale in eV
+T0_S= (MASS_e*L0**2)/ HBAR_SI      #Time scale in seconds 
+K0= 1.0/ L0                     # Wavevector scale in m^-1
+
+############################
+#Dimensionless solver units#
+############################
+
+HBAR= 1.0
+MASS= 1.0
+
+

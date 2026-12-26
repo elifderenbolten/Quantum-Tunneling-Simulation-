@@ -1,7 +1,7 @@
 # Quantum-Tunneling-Simulation-
 # Quantum Tunneling Simulation
 
-A collaborative simulation exploring the 1D quantum tunneling effect by numerically solving the Time-Dependent Schrödinger Equation (TDSE).
+A collaborative simulation exploring the 2D quantum tunneling effect by numerically solving the Time-Dependent Schrödinger Equation (TDSE).
 
 ## Team & Architecture
 * **Backend (Physics & Solver):** `src/` and `tests/` — Python numerical engine computing wave packet evolution, probability densities, and transmission/reflection coefficients.
@@ -16,7 +16,7 @@ Quantum-Tunneling-Simulation-/
 ├── .gitignore
 ├── src/                    # Backend physics & numerical solver
 │   ├── __init__.py
-│   ├── parameters.py       # Physical constants (natural units ħ = m = 1) and grid setup
+│   ├── parameters.py       # Physical constants and grid setup
 │   ├── potentials.py       # Barrier definitions (free particle, square, double, Gaussian)
 │   ├── wavefunctions.py    # Initial normalized Gaussian wave packet generation
 │   ├── solver.py           # Numerical TDSE time-evolution engine
@@ -25,3 +25,4 @@ Quantum-Tunneling-Simulation-/
 │   └── test_solver.py      # Probability conservation and barrier physics validation
 └── frontend/               # Visualization & UI (Tarun)
 
+##

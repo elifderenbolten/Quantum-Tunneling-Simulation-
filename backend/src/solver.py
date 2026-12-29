@@ -12,13 +12,13 @@ class SplitStepSolver:
         dy: float=params.dy, 
         dt: float=params.dt,
     )-> None:
-        self.psi= psi0.astype(np.complex128, copy=True)
+        self.psi= psi.astype(np.complex128, copy=True)
         self.V= V.astype(float, copy=True)
         self.dx= dx
         self.dy= dy
         self.dt= dt
 
-        nx,ny= psi0.shape
+        nx,ny= psi.shape
 
         #Building the 2D momentum space grid:
         kx= 2.0* np.pi * np.fft.fftfreq(nx, d=dx)

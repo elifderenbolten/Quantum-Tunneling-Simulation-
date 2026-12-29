@@ -58,3 +58,15 @@ X, Y = np.meshgrid(x, y, indexing="ij")
 
 dt = 0.01
 
+########################
+# Default Wave Packet  #
+########################
+
+X0 = -4.0
+Y0 = 0.0
+
+KX0 = 4.0
+KY0 = 0.0
+
+SIGMA_X = 1.0
+SIGMA_Y = 1.0

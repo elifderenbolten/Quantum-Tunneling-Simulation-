@@ -34,4 +34,27 @@ K0= 1.0/ L0                     # Wavevector scale in m^-1
 HBAR= 1.0
 MASS= 1.0
 
+########################
+# 2D Simulation Grid   #
+########################
+
+NX = 128
+NY = 128
+
+X_MIN, X_MAX = -10.0, 10.0
+Y_MIN, Y_MAX = -10.0, 10.0
+
+x = np.linspace(X_MIN, X_MAX, NX, endpoint=False)
+y = np.linspace(Y_MIN, Y_MAX, NY, endpoint=False)
+
+dx = x[1] - x[0]
+dy = y[1] - y[0]
+
+X, Y = np.meshgrid(x, y, indexing="ij")
+
+########################
+# Time Stepping        #
+########################
+
+dt = 0.01
 

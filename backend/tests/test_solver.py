@@ -10,7 +10,7 @@ from src.solver import SplitStepSolver
 
 #2. Initialize state and potential 
 psi0= gaussian_wavepacket_2D()
-V= free_particle() #### Swap to vertical_barrier() or double_slit() once verified
+V= vertical_barrier() #### Swap to vertical_barrier() or double_slit() once verified
 
 solver = SplitStepSolver(psi0, V)
 
@@ -37,11 +37,17 @@ if np.max(V)> 0:
 
 #Setup animation loop 
 steps_per_frame= 5
-
+x_barrier=0.0
+right_mask= params.X > x_barrier 
 def update(frame):
     solver.step(steps_per_frame)
+    prob_density = solver.probability_density()
     img.set_data(solver.probability_density().T)
     t = (frame+1)* steps_per_frame * params.dt 
+    total_prob = solver.total_probability()
+    T= np.sum(prob_density[right_mask])*params.dx * params.dy
+    R= 1.0-T
+
     title = ax.set_title(f"t = {t:.2f} | Total Prob = {solver.total_probability():.4f}")
     return[img, title]
 

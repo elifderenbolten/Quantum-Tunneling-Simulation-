@@ -27,7 +27,7 @@ img= ax.imshow(
 )
 ax.set_xlabel("x")
 ax.set_ylabel("y")
-title= ax.set_title(f"t= 0.00 | Total Prob = 0.4")
+title = ax.set_title(f"t = 0.00 | Total Prob = {solver.total_probability():.4f}")
 
 ############## Overlay barrier for the non-zero case ####################
 
@@ -42,12 +42,11 @@ def update(frame):
     solver.step(steps_per_frame)
     img.set_data(solver.probability_density().T)
     t = (frame+1)* steps_per_frame * params.dt 
-    title= ax.set_title(f"t= 0.20 | Total Prob = 0.4")
+    title = ax.set_title(f"t = {t:.2f} | Total Prob = {solver.total_probability():.4f}")
     return[img, title]
 
 
 anim = FuncAnimation(fig, update, frames=150, interval=30, blit=False)
 plt.tight_layout()
 plt.show()
-
 

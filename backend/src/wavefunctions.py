@@ -29,7 +29,7 @@ def gaussian_wavepacket_2D(
 #Renormalise numerically so total probability on the discrete grid == 1.0:
         dx= X[1,0] - X[0,0]
         dy= Y[0,1] - Y[0,0]
-        total_prob= np.sum(np.abs(psi)*dx*dy)
+        total_prob= np.sum(np.abs(psi)**2)*dx*dy
 
         return psi / np.sqrt (total_prob)
 

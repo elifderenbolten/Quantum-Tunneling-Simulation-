@@ -47,7 +47,7 @@ def update(frame):
     total_prob = solver.total_probability()
     T= np.sum(prob_density[right_mask])*params.dx * params.dy
     R= 1.0-T
-
+    print(f"t = {t:.2f} | Total = {total_prob:.4f} | T = {T:.4f} | R = {R:.4f}")
     title = ax.set_title(f"t = {t:.2f} | Total Prob = {solver.total_probability():.4f}")
     return[img, title]
 

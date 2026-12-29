@@ -32,7 +32,7 @@ title = ax.set_title(f"t = 0.00 | Total Prob = {solver.total_probability():.4f}"
 ############## Overlay barrier for the non-zero case ####################
 
 if np.max(V)> 0:
-    ax.contour (params.X, params.Y, V, levels=[np.max(V)*0.5], colours="cyan", alpha=0.6)
+    ax.contour (params.X, params.Y, V, levels=[np.max(V)*0.5], colors="cyan", alpha=0.6)
 
 
 #Setup animation loop 
